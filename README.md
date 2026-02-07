@@ -1,4 +1,4 @@
-# uchino-sensors
+# VOICEVOX
 
 温湿度センサーで値をとってグラフにする
 
