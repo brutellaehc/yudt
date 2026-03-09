@@ -1,4 +1,4 @@
-# snatakae
+# automatic
 
 温湿度センサーで値をとってグラフにする
 
