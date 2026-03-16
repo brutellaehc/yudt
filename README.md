@@ -1,4 +1,4 @@
-# automatic
+# TAKEOUT
 
 温湿度センサーで値をとってグラフにする
 
