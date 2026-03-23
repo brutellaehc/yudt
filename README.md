@@ -1,4 +1,4 @@
-# TAKEOUT
+# howtheytest-jp
 
 温湿度センサーで値をとってグラフにする
 
