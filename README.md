@@ -1,4 +1,4 @@
-# howtheytest-jp
+# SPAcom
 
 温湿度センサーで値をとってグラフにする
 
