@@ -1,4 +1,4 @@
-# linkml
+# digitaltwin
 
 温湿度センサーで値をとってグラフにする
 
